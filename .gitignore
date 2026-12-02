@@ -1,0 +1,32 @@
+cat > .gitignore <<'EOF'
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+
+# Trained models
+models/
+*.joblib
+
+# Experimental results
+results/
+
+# Academic deliverables
+Entregables_PEC3/
+*.zip
+
+# IDE and operating system
+.DS_Store
+.vscode/
+.idea/
+EOF
